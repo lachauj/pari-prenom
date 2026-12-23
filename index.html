@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elle s’appellera… | Parie sur le prénom</title>
+<meta name="description" content="On attend une fille. Parie sur son prénom, réponse à la naissance.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#ffd04a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Elle s’appellera…">
+<meta property="og:description" content="On attend une fille. Parie sur son prénom, réponse à la naissance.">
+<meta property="og:image" content="https://lachauj.github.io/pari-prenom/apercu.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23ffd04a'/%3E%3Crect x='14' y='14' width='72' height='72' rx='18' fill='%23fff'/%3E%3Ctext x='50' y='70' font-family='sans-serif' font-weight='800' font-size='56' text-anchor='middle' fill='%232a1033'%3E?%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg class="reserve" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="g-cube" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3ebe6"/>
+    </linearGradient>
+    <radialGradient id="g-ronde" cx=".36" cy=".3" r=".8">
+      <stop offset="0" stop-color="#ff7ab8"/><stop offset=".55" stop-color="#f0308a"/><stop offset="1" stop-color="#b3125f"/>
+    </radialGradient>
+    <clipPath id="c-damier"><rect x="-42" y="-42" width="84" height="84" rx="18"/></clipPath>
+  </defs>
+
+  <symbol id="p-cube" viewBox="-50 -50 100 100">
+    <rect x="-46" y="-42" width="92" height="92" rx="20" fill="#2a1033" opacity=".2"/>
+    <rect x="-47" y="-47" width="94" height="94" rx="20" fill="#d9ccc8"/>
+    <rect x="-47" y="-47" width="94" height="87" rx="20" fill="url(#g-cube)"/>
+  </symbol>
+  <symbol id="p-disque" viewBox="-50 -50 100 100">
+    <ellipse cx="0" cy="3" rx="22" ry="34" fill="#2a1033" opacity=".2"/>
+    <ellipse cx="0" cy="0" rx="22" ry="34" fill="#2340d9"/>
+    <ellipse cx="-7" cy="-13" rx="5" ry="10" fill="#fff" opacity=".55"/>
+  </symbol>
+  <symbol id="p-coeur" viewBox="-50 -50 100 100">
+    <path d="M0 46C-30 24-46 8-46-13-46-31-33-41-21-41-11-41-4-35 0-27 4-35 11-41 21-41 33-41 46-31 46-13 46 8 30 24 0 46Z" fill="#e23420"/>
+    <path d="M0 46C-30 24-46 8-46-13-46-16-45.600-19-45-21-42 0-26 14 0 33 26 14 42 0 45-21 45.600-19 46-16 46-13 46 8 30 24 0 46Z" fill="#a81c10"/>
+    <ellipse cx="-24" cy="-22" rx="10" ry="6" transform="rotate(-38 -24 -22)" fill="#fff" opacity=".75"/>
+  </symbol>
+  <symbol id="p-etoile" viewBox="-50 -50 100 100">
+    <path d="M0-41 12-14 41-11 19 9 26 38 0 23-26 38-19 9-41-11-12-14Z" fill="#2340d9" stroke="#2340d9" stroke-width="13" stroke-linejoin="round"/>
+    <ellipse cx="-9" cy="-14" rx="9" ry="5" transform="rotate(-50 -9 -14)" fill="#fff" opacity=".7"/>
+  </symbol>
+  <symbol id="p-fleur" viewBox="-50 -50 100 100">
+    <g fill="#fffdf8" stroke="#d9ccc8" stroke-width="3">
+      <circle cx="0" cy="-27" r="19"/><circle cx="26" cy="-8" r="19"/><circle cx="16" cy="22" r="19"/><circle cx="-16" cy="22" r="19"/><circle cx="-26" cy="-8" r="19"/>
+    </g>
+    <circle r="22" fill="#fffdf8"/><circle r="15" fill="#ff8a1f"/><circle cx="-5" cy="-5" r="4" fill="#fff" opacity=".7"/>
+  </symbol>
+  <symbol id="p-ronde" viewBox="-50 -50 100 100">
+    <circle r="45" fill="url(#g-ronde)"/><ellipse cx="-16" cy="-19" rx="11" ry="7" transform="rotate(-38 -16 -19)" fill="#fff" opacity=".85"/>
+  </symbol>
+  <symbol id="p-smiley" viewBox="-50 -50 100 100">
+    <circle r="45" fill="#2a1033"/><circle r="39" fill="#ffe23d"/>
+    <ellipse cx="-13" cy="-10" rx="4.500" ry="8" fill="#2a1033"/><ellipse cx="13" cy="-10" rx="4.500" ry="8" fill="#2a1033"/>
+    <path d="M-22 8C-15 27 15 27 22 8" fill="none" stroke="#2a1033" stroke-width="6" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="p-lune" viewBox="-50 -50 100 100">
+    <path d="M12-44A45 45 0 1 0 42 22 37 37 0 0 1 12-44Z" fill="#7a4fe0" stroke="#7a4fe0" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M-30-12A32 32 0 0 1-17-28" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".7"/>
+  </symbol>
+  <symbol id="p-goutte" viewBox="-50 -50 100 100">
+    <path d="M0-47C16-22 35-5 35 14A35 34 0 0 1-35 14C-35-5-16-22 0-47Z" fill="#0f9d74"/>
+    <path d="M-20 14A20 20 0 0 0-8 31" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".7"/>
+  </symbol>
+  <symbol id="p-damier" viewBox="-50 -50 100 100">
+    <g clip-path="url(#c-damier)">
+      <rect x="-42" y="-42" width="84" height="84" fill="#fffdf8"/>
+      <path d="M-42-42h28v28h-28zM14-42h28v28H14zM-14-14h28v28h-28zM-42 14h28v28h-28zM14 14h28v28H14z" fill="#2a1033"/>
+    </g>
+    <rect x="-42" y="-42" width="84" height="84" rx="18" fill="none" stroke="#2a1033" stroke-width="5"/>
+  </symbol>
+</svg>
+
+<main>
+  <section class="table" aria-labelledby="titre">
+    <h1 id="titre">Elle s’appellera</h1>
+    <div class="fil-hote fil-hero" id="fil-hero"></div>
+
+    <div class="corps">
+      <p class="essai" id="essai" hidden></p>
+
+      <form id="formulaire" novalidate>
+        <p class="intro">On attend une fille. Parie sur son prénom, réponse à la naissance.</p>
+        <div class="champs">
+          <div class="champ">
+            <label for="prenom">Son prénom, selon toi</label>
+            <input id="prenom" name="prenom" type="text" maxlength="20" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="next" aria-describedby="err-prenom">
+            <p class="erreur" id="err-prenom" aria-live="polite"></p>
+          </div>
+          <div class="champ">
+            <label for="qui">Et toi, tu es&nbsp;?</label>
+            <input id="qui" name="qui" type="text" maxlength="24" autocomplete="given-name" autocapitalize="words" spellcheck="false" enterkeyhint="done" aria-describedby="err-qui">
+            <p class="erreur" id="err-qui" aria-live="polite"></p>
+          </div>
+          <fieldset class="champ">
+            <legend>Choisis ta perle</legend>
+            <div class="perles" id="perles"></div>
+          </fieldset>
+        </div>
+        <div class="envoi">
+          <button class="bouton" type="submit" id="parier">Parier</button>
+          <button class="lien" type="button" id="annuler" hidden>Annuler</button>
+          <p class="erreur" id="err-envoi" role="alert"></p>
+        </div>
+      </form>
+
+      <div id="mes-paris" tabindex="-1" hidden>
+        <ul class="mes-paris" id="mes-paris-liste"></ul>
+        <button class="bouton" type="button" id="autre">Parier pour quelqu’un d’autre</button>
+      </div>
+
+      <p class="annonce" id="annonce" hidden></p>
+      <noscript><p class="intro">Ce site a besoin de JavaScript pour enregistrer les paris.</p></noscript>
+    </div>
+  </section>
+
+  <section class="mur" aria-labelledby="titre-mur">
+    <div class="corps entete">
+      <h2 id="titre-mur">Les paris</h2>
+      <p id="bilan" aria-live="polite"></p>
+    </div>
+    <ol class="rangs" id="rangs"></ol>
+    <div class="corps" id="etat-mur"></div>
+  </section>
+</main>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

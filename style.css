@@ -1,0 +1,172 @@
+:root {
+  color-scheme: light;
+  --miel: #ffd04a;
+  --bonbon: #ff9cc7;
+  --encre: #2a1033;
+  --cobalt: #2340d9;
+  --tomate: #e23420;
+  --brique: #a3160a;
+  --blanc: #fffdf8;
+  --marge: clamp(1rem, 5vw, 5rem);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { background: var(--bonbon); -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  color: var(--encre);
+  font: 500 1.0625rem/1.5 "Bricolage Grotesque", ui-rounded, system-ui, sans-serif;
+  font-optical-sizing: auto;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, p, ul, ol, fieldset { margin: 0; padding: 0; border: 0; }
+ul, ol { list-style: none; }
+[hidden] { display: none !important; }
+
+.reserve { position: absolute; width: 0; height: 0; overflow: hidden; }
+.corps { padding-inline: var(--marge); }
+.invisible { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* La table : le fil qu'on enfile */
+
+.table { background: var(--miel); padding-block: clamp(1.75rem, 5vw, 3.5rem) clamp(2.5rem, 6vw, 5rem); }
+
+h1 {
+  padding-inline: var(--marge);
+  font-size: clamp(2.75rem, 12vw, 10.5rem);
+  font-weight: 800;
+  font-stretch: 86%;
+  line-height: .95;
+  letter-spacing: -.012em;
+  text-wrap: balance;
+}
+
+.fil-hote { position: relative; width: 100%; }
+.fil-hote svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.fil-hero { height: clamp(7rem, 17vw, 13rem); margin-block: clamp(.5rem, 2vw, 1.25rem) clamp(1rem, 2.5vw, 2.25rem); }
+
+.fil { fill: none; stroke: var(--tomate); stroke-width: 3; stroke-linecap: round; }
+.mur .fil { stroke: var(--blanc); stroke-width: 2.5; }
+.fil-hote text {
+  font-size: 60px;
+  font-weight: 800;
+  text-anchor: middle;
+  fill: var(--encre);
+}
+
+.essai {
+  margin-bottom: 1.25rem;
+  padding: .6rem 1rem;
+  width: fit-content;
+  background: var(--encre);
+  color: var(--blanc);
+  border-radius: .75rem;
+}
+
+.intro { font-size: clamp(1.125rem, 1.6vw, 1.375rem); line-height: 1.35; max-width: 36ch; text-wrap: pretty; }
+@media (min-width: 60rem) { .intro { max-width: none; } }
+
+.champs { display: grid; gap: 1.25rem 3rem; margin-top: 1.5rem; }
+@media (min-width: 60rem) { .champs { grid-template-columns: 1fr 1fr auto; margin-top: 2.25rem; } }
+
+.champ { min-width: 0; }
+.champ label, .champ legend { display: block; padding: 0; font-weight: 600; }
+
+.champ input[type="text"] {
+  width: 100%;
+  height: 3.25rem;
+  padding: 0;
+  border: 0;
+  border-bottom: 3px solid var(--encre);
+  border-radius: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -.01em;
+}
+.champ input[type="text"]:focus { outline: none; border-bottom-color: var(--cobalt); box-shadow: inset 0 -3px 0 var(--cobalt); }
+.champ input[aria-invalid="true"] { border-bottom-color: var(--brique); }
+
+.erreur { color: var(--brique); font-weight: 650; line-height: 1.35; }
+.erreur:not(:empty) { margin-top: .5rem; }
+
+.perles { display: grid; grid-template-columns: repeat(8, minmax(0, 3rem)); }
+.perles label { position: relative; display: grid; place-items: center; height: 3.25rem; cursor: pointer; }
+.perles input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.perles svg { width: 2rem; height: 2rem; transition: transform .25s cubic-bezier(.2, 1.4, .4, 1); }
+.perles label:hover svg { transform: scale(1.12); }
+.perles label:has(:checked) { box-shadow: inset 0 -3px 0 var(--encre); }
+.perles label:has(:checked) svg { transform: scale(1.25) translateY(-2px); }
+.perles label:has(:focus-visible) { outline: 3px solid var(--cobalt); outline-offset: 2px; border-radius: .5rem; }
+
+.envoi { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; margin-top: 1.75rem; }
+
+.bouton {
+  min-height: 3.5rem;
+  padding: .5rem 1.75rem;
+  border: 0;
+  border-radius: 1rem;
+  background: var(--cobalt);
+  color: var(--blanc);
+  font: inherit;
+  font-size: 1.25rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background .15s, transform .15s;
+}
+.bouton:hover { background: #162cb0; }
+.bouton:active { transform: translateY(2px); }
+.bouton[aria-disabled="true"] { opacity: .65; cursor: progress; }
+@media (max-width: 40rem) { .envoi .bouton { width: 100%; } }
+
+.lien {
+  min-height: 2.75rem;
+  padding: 0 .25rem;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-weight: 650;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: .25em;
+  cursor: pointer;
+}
+.bouton:focus-visible, .lien:focus-visible { outline: 3px solid var(--encre); outline-offset: 3px; border-radius: .75rem; }
+
+#mes-paris:focus { outline: none; }
+.mes-paris { margin-bottom: 1.5rem; }
+.mes-paris li { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1rem; font-size: clamp(1.25rem, 2.4vw, 1.75rem); font-weight: 650; line-height: 1.3; }
+.mes-paris .lien { font-size: 1.0625rem; }
+
+.annonce { font-size: clamp(1.5rem, 3.4vw, 2.5rem); font-weight: 700; line-height: 1.2; letter-spacing: -.015em; max-width: 40ch; }
+.annonce span { display: block; text-wrap: balance; }
+
+/* Le mur : un fil par prénom, une perle par personne */
+
+.mur { background: var(--bonbon); padding-block: clamp(2.25rem, 5vw, 4rem) clamp(3rem, 7vw, 6rem); min-height: 45vh; }
+
+.entete { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 2rem; }
+h2 { font-size: clamp(2.25rem, 5.5vw, 4.25rem); font-weight: 800; font-stretch: 86%; line-height: 1; letter-spacing: -.01em; }
+#bilan { font-size: 1.125rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+
+.rangs { margin-top: clamp(1rem, 3vw, 2rem); }
+.rang { padding-block: .5rem 1rem; }
+.rang .fil-hote { height: clamp(4.25rem, 8vw, 6rem); }
+.parieurs { display: flex; flex-wrap: wrap; gap: .1rem 1rem; padding-inline: var(--marge); font-weight: 600; }
+.parieurs li { display: inline-flex; align-items: center; gap: .4rem; }
+.parieurs svg { width: 1.125rem; height: 1.125rem; flex: none; }
+
+.vide { margin-top: 1.5rem; font-size: 1.25rem; font-weight: 600; }
+.vide + .bouton { margin-top: 1rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; }
+}
+
+.table:has(+ .mur[hidden]) { min-height: 100dvh; }
